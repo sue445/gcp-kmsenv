@@ -1,5 +1,12 @@
 ## Unreleased
-[full changelog](http://github.com/sue445/gcp-kmsenv/compare/v0.2.18...master)
+[full changelog](http://github.com/sue445/gcp-kmsenv/compare/v0.2.19...master)
+
+## [v0.2.19](https://github.com/sue445/gcp-kmsenv/releases/tag/v0.2.19)
+[full changelog](http://github.com/sue445/gcp-kmsenv/compare/v0.2.18...v0.2.19)
+
+* [CVE-2026-97044][CVE-2026-97047][CVE-2026-97053] Requires Go 1.26.12, upgrade to golang.org/x/net v0.65.0
+  * https://github.com/sue445/gcp-kmsenv/pull/595
+* Upgrade dependencies
 
 ## [v0.2.18](https://github.com/sue445/gcp-kmsenv/releases/tag/v0.2.18)
 [full changelog](http://github.com/sue445/gcp-kmsenv/compare/v0.2.17...v0.2.18)
